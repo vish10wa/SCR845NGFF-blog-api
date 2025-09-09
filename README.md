@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Blog API
 
 A RESTful API for a blog application built with Node.js, Express, and MongoDB.
@@ -203,3 +204,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Mongoose](https://mongoosejs.com/)
 - [JWT](https://jwt.io/)
 - [Swagger](https://swagger.io/)
+=======
+# SCR845NGFF-blog-api
+>>>>>>> fe0c7426851ed0a0aed527ab915ce3cd2551991a
